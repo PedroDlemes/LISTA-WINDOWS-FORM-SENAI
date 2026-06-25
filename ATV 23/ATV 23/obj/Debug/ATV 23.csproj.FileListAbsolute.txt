@@ -1,0 +1,8 @@
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\obj\Debug\ATV 23.csprojResolveAssemblyReference.cache
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\bin\Debug\ATV 23.exe.config
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\bin\Debug\ATV 23.exe
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\bin\Debug\ATV 23.pdb
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\obj\Debug\ATV_23.MainForm.resources
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\obj\Debug\ATV 23.csproj.GenerateResource.Cache
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\obj\Debug\ATV 23.exe
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 23\ATV 23\obj\Debug\ATV 23.pdb

@@ -1,0 +1,8 @@
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\obj\Debug\ATV 22.csprojResolveAssemblyReference.cache
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\obj\Debug\ATV_22.MainForm.resources
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\obj\Debug\ATV 22.csproj.GenerateResource.Cache
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\bin\Debug\ATV 22.exe.config
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\bin\Debug\ATV 22.exe
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\bin\Debug\ATV 22.pdb
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\obj\Debug\ATV 22.exe
+C:\Users\aluno_iot.CENTRO40\Desktop\ATV 22\ATV 22\obj\Debug\ATV 22.pdb

@@ -1,0 +1,16 @@
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\bin\Debug\ATV 24.exe.config
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\bin\Debug\ATV 24.exe
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\bin\Debug\ATV 24.pdb
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\obj\Debug\ATV 24.csprojResolveAssemblyReference.cache
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\obj\Debug\ATV_24.MainForm.resources
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\obj\Debug\ATV 24.csproj.GenerateResource.Cache
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\obj\Debug\ATV 24.exe
+C:\Users\aluno_iot.CENTRO40\Documents\SharpDevelop Projects\ATV 24\ATV 24\obj\Debug\ATV 24.pdb
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\bin\Debug\ATV 24.exe.config
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\bin\Debug\ATV 24.exe
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\bin\Debug\ATV 24.pdb
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\obj\Debug\ATV 24.csprojResolveAssemblyReference.cache
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\obj\Debug\ATV_24.MainForm.resources
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\obj\Debug\ATV 24.csproj.GenerateResource.Cache
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\obj\Debug\ATV 24.exe
+C:\Users\palgu\OneDrive\Área de Trabalho\ATV 24\ATV 24\obj\Debug\ATV 24.pdb
