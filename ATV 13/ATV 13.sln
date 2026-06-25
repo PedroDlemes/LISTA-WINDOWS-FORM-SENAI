@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 5.2
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATV 13", "ATV 13\ATV 13.csproj", "{77FBDF00-98D6-42C5-82A8-85E670F19A79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77FBDF00-98D6-42C5-82A8-85E670F19A79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77FBDF00-98D6-42C5-82A8-85E670F19A79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77FBDF00-98D6-42C5-82A8-85E670F19A79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77FBDF00-98D6-42C5-82A8-85E670F19A79}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,8 @@
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\bin\Debug\ATV 21.exe.config
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\bin\Debug\ATV 21.exe
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\bin\Debug\ATV 21.pdb
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\obj\Debug\ATV 21.csprojResolveAssemblyReference.cache
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\obj\Debug\ATV_21.MainForm.resources
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\obj\Debug\ATV 21.csproj.GenerateResource.Cache
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\obj\Debug\ATV 21.exe
+C:\Users\palgu\OneDrive\Documentos\SharpDevelop Projects\ATV 21\ATV 21\obj\Debug\ATV 21.pdb
